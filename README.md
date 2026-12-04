@@ -6,7 +6,7 @@
   **Swiss Ephemeris, engineered in pure Zig.**  
   *Bit-for-bit identical to the C reference across 4.4M+ test cases.*
 
-  [![CI](https://github.com/mshafiee/swisseph-zig/actions/workflows/ci.yml/badge.svg)](https://github.com/mshafiee/swisseph-zig/actions/workflows/ci.yml)
+  [![CI](https://github.com/astrology-labs/swisseph-zig/actions/workflows/ci.yml/badge.svg)](https://github.com/astrology-labs/swisseph-zig/actions/workflows/ci.yml)
   [![Zig](https://img.shields.io/badge/zig-0.16.x-orange.svg)](https://ziglang.org)
   [![License](https://img.shields.io/badge/license-AGPL--3.0%20%7C%20Commercial-blue.svg)](LICENSE)
 </div>
@@ -47,7 +47,7 @@ Upstream Swiss Ephemeris is the undisputed gold standard for astronomical comput
 Add the package to your `build.zig.zon`:
 
 ```sh
-zig fetch --save git+https://github.com/mshafiee/swisseph-zig
+zig fetch --save git+https://github.com/astrology-labs/swisseph-zig
 ```
 
 Then consume it in your code with explicit state tracking:
@@ -124,7 +124,7 @@ Every release automatically compiles and tests 9 target architectures:
 | `wasm32-freestanding` | `.tar.gz` | `.a` (libc-free) | — |
 | `wasm32-wasi` | `.tar.gz` | `.a` | WASI |
 
-Artifacts and their `SHA256SUMS` files are hosted on the [GitHub Releases page](https://github.com/mshafiee/swisseph-zig/releases).
+Artifacts and their `SHA256SUMS` files are hosted on the [GitHub Releases page](https://github.com/astrology-labs/swisseph-zig/releases).
 
 #### macOS Linking Note
 The prebuilt dynamic library uses `@rpath`. When linking dynamically on macOS:
